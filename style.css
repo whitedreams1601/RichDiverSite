@@ -1,0 +1,286 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    /* background-color: #000912; */
+    color: white;
+    font-family: 'Nunito';
+}
+body{
+    background-color: #000912;
+}
+/* body {
+    background-color: #000912;
+    color: white;
+    font-family: 'Nunito';
+}
+input {
+    color: white;
+    font-family: 'Nunito';
+} */
+
+/* HEADr */
+.head {
+    height: 115px;
+    padding: 0px 54px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+}
+#icons1 {
+    width: 72px;
+    height: 42px;
+}
+#icons2 {
+    width: 51px;
+    height: 59px;
+}
+#icons3 {
+    width: 76px;
+    height: 55px;
+}
+#icons4 {
+    width: 68px;
+    height: 41px;
+}
+#srch {
+    width: 21px;
+    height: 21px;
+}
+.menu-btn {
+    background-color: transparent;
+    border: none;
+    width: 78px;
+    height: 60px;
+}
+.menu-item {
+    margin-right: 20px;
+}
+.menu-btn :hover {
+    cursor: pointer;
+}
+.search .menu-btn {
+    width: 21px;
+    height: 21px;
+}
+.search {
+    border: 1px solid white;
+    border-radius: 19px;
+    height: 64px;
+    padding: 0px 42px;
+    flex: 1;
+    gap: 22px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    max-width: 600px;
+    min-width: 300px;
+}
+.search input {
+    height: 64px;
+    flex: 1;
+    background-color: transparent;
+    border: none;
+    text-align: right;
+}
+.search input::placeholder {
+    color: currentColor;
+    opacity: 1;
+}
+/* бвлуемся с поиском */
+.search input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* main craft */
+.bgimg {
+    background-image: url(pictures/picturebackground.png);
+    height: 87vw;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+    /* height: 1335px;
+    text-align: center;
+    position: relative;
+    top: 30vh; */
+    text-align: center;
+    transform: translateY(-50%);
+}
+.logo img {
+    max-width: 25%;
+    height: auto;
+    /* width: 363px;
+    height: 256px; */
+}
+.logo p {
+    display: inline-block;
+    width: 40vw;
+    font-size: 1.3vw;
+    margin-top: 0.5rem;
+    font-family: 'NunitoBold';
+}
+
+/* О нас */
+.onasmini {
+    display: flex;
+    justify-content: center;
+    height: 42vw;
+}
+.text {
+    width: 42vw;
+    margin-right: 20px;
+}
+/* verhnii blok */
+h2 {
+    font-family: 'Buyan';
+    font-size: 3.5vw; /* 3.4rem */
+}
+.onasmini p {
+    margin-top: 2vw;
+    font-size: 1.7vw; /* 1.7rem */
+    margin-bottom: 5vw;
+    font-family: 'Nunito';
+}
+/* niznii blok */
+.onasmini ul {
+    list-style: none;
+    margin-top: 7px;
+}
+.onasmini ul li {
+    position: relative;
+    padding-left: 4.5vw;
+    margin-top: 1.5vw;
+    font-size: 1.8vw; /* 1.7rem */
+}
+.onasmini ul li::before {
+    content: "";
+    position: absolute;
+    left: 1.5vw;
+    width: 2vw;
+    height: 2vw;
+    background-image: url("pictures/icons/icongalochka.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.onasmini img {
+    width: 42vw;
+}
+/* grid */
+.popularblyuda {
+    margin: 10vw 2vw;
+}
+.popularblyuda h1 {
+    font-family: 'BuyanBold';
+    font-size: 4vw;
+    margin-left: 10vw;
+    margin-bottom: 3vw;
+}
+.grid {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    margin: 0 9vw;
+}
+.kartochkablyuda img {
+    height: 20vw;
+    border: 1px solid white;
+    border-radius: 2.5vw;
+}
+.name {
+    width: 23vw;
+    display: flex;
+    justify-content: space-between;
+    font-size: 2.2vw;
+    margin-top: 1vw;
+    margin-bottom: 3vw;
+}
+.name p {
+    font-family: 'NunitoBold';
+}
+.namename {
+    margin-left: 2.8vw;
+}
+
+/* fu ter */
+footer {
+    background-color: black;
+    height: 17vw;
+    display: flex;
+    justify-items: left;
+    gap: 18vw;
+    padding-left: 10vw;
+    padding-top: 5vw;
+}
+.logoNiz {
+    width: 25vw;
+    font-size: 2.2vw;
+}
+.logoNiz img {
+    height: 8vw;
+    width: 10vw;
+}
+.socseti {
+    font-size: 2.2vw;
+}
+.socseti ol {
+    list-style: none;
+}
+.socseti li {
+    margin-left: 2.2vw;
+    font-size: 1.8vw;
+    position: relative;
+}
+.socseti li::before {
+    content: "";
+    position: absolute;
+    left: -2.7vw;
+    top: 0.4vw;
+    width: 2vw;
+    height: 2vw;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#xcomIcon::before {
+    background-image: url("pictures/icons/iconX.png");
+}
+#instIcon::before {
+    background-image: url("pictures/icons/iconInst.png");
+}
+#tmeIcon::before {
+    background-image: url("pictures/icons/iconTg.png");
+}
+
+
+
+/* шрифты */
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito/Nunito-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NunitoBold";
+  src: url("fonts/Nunito/Nunito-Bold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Buyan";
+  src: url("fonts/Buyan/BuyanRegular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BuyanBold";
+  src: url("fonts/Buyan/BuyanBold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: bold;
+}
